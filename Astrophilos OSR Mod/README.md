@@ -11,4 +11,4 @@ A few modifications to the [wonderful Astrophilos OSR (rotator)](https://makerwo
 
 - I couldn't readily find the 14t pulley and the belt, so I designed and printed them both (TPU95A for the belt). I printer a 248mm belt that seems to fit better thant the 252mm 
 
-![](./Astrophilos OSR moded.jpg)
+![](./AstrophilosOSRmoded.jpg)
